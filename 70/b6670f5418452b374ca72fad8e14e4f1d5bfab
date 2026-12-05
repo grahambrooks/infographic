@@ -1,0 +1,27 @@
+Cargo.lock
+  s_6a7400f05901ed::t_521773a93b0607 163,165,185,187,197,199,319-324,437,439,447,449,455,466,471,473,504,703,705,708,711-712,717,719,729,731,740,742,746,748,828,830,905,907,910,912-913,927-933,935,984-994,1106,1108,1171-1214
+Cargo.toml
+  s_6a7400f05901ed::t_b5bf1292f49eb6 5,18,21-22,26,28
+README.md
+  s_6a7400f05901ed::t_770cc39b52ce6f 36
+rust-toolchain.toml
+  s_6a7400f05901ed::t_cc47b83623ebfb 3
+src/check/geometry.rs
+  s_6a7400f05901ed::t_8a25a015769356 156-157,175-181,218
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "70b6670f5418452b374ca72fad8e14e4f1d5bfab",
+  "prompts": {},
+  "sessions": {
+    "s_6a7400f05901ed": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4accddb7-3a70-41f9-a455-cfbc9532a65c",
+        "model": "unknown"
+      },
+      "human_author": "Graham Brooks <graham@grahambrooks.com>"
+    }
+  }
+}
