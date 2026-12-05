@@ -1,0 +1,21 @@
+spikes/embedding-modes/package-lock.json
+  s_6a7400f05901ed::t_caae5e38128fa6 9,13-15,18,28-30
+spikes/embedding-modes/package.json
+  s_6a7400f05901ed::t_875994ed71c402 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ed07cd398d369430b7264846b37668bb37843fb2",
+  "prompts": {},
+  "sessions": {
+    "s_6a7400f05901ed": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4accddb7-3a70-41f9-a455-cfbc9532a65c",
+        "model": "unknown"
+      },
+      "human_author": "Graham Brooks <graham@grahambrooks.com>"
+    }
+  }
+}
